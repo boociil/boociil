@@ -39,17 +39,6 @@ Building web applications from interface to backend, with a focus on clean code 
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=boociil&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=boociil&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
-
----
-
 <div align="center">
 
 Open to collaboration and remote opportunities. Feel free to reach out! 🚀
