@@ -26,7 +26,7 @@ Building web applications from interface to backend, with a focus on clean code 
 
 ### Programming Languages
 <img src="https://skillicons.dev/icons?i=js,py,php,c,cpp,cs,java&theme=dark" alt="Programming languages" />
-&nbsp;![Pascal](https://img.shields.io/badge/Pascal-1F1F1F?style=flat-square)
+
 
 ### Frameworks & Libraries
 <img src="https://skillicons.dev/icons?i=react,vue,express,laravel,nextjs&theme=dark" alt="Frameworks" />
